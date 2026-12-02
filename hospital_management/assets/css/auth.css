@@ -1,0 +1,128 @@
+
+/* AUTHENTICATION PAGES */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(
+        135deg,
+        #eaf8fa,
+        #f5f8fc
+    );
+    color: #263746;
+}
+
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 15px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 500px;
+    padding: 35px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.registration-card {
+    max-width: 760px;
+}
+
+.auth-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.auth-heading i {
+    font-size: 42px;
+    color: #087f8c;
+    margin-bottom: 15px;
+}
+
+.auth-heading h2 {
+    font-weight: 700;
+    color: #173b4d;
+}
+
+.auth-heading p {
+    color: #718096;
+}
+
+.auth-card label {
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+.auth-card .form-control,
+.auth-card .form-select {
+    padding: 11px;
+    border-radius: 7px;
+    border: 1px solid #dce5ea;
+}
+
+.auth-card .form-control:focus,
+.auth-card .form-select:focus {
+    border-color: #087f8c;
+    box-shadow: 0 0 0 0.2rem rgba(8, 127, 140, 0.12);
+}
+
+.auth-card .input-group-text {
+    background: #eaf8fa;
+    color: #087f8c;
+    border-color: #dce5ea;
+}
+
+.btn-auth {
+    background: #087f8c;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 7px;
+}
+
+.btn-auth:hover {
+    background: #066570;
+    color: white;
+}
+
+.auth-footer {
+    text-align: center;
+    margin-top: 25px;
+    color: #64748b;
+    line-height: 2;
+    font-size: 14px;
+}
+
+.auth-footer a {
+    color: #087f8c;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.auth-footer a:hover {
+    text-decoration: underline;
+}
+
+@media(max-width: 576px) {
+
+    .auth-card {
+        padding: 23px 18px;
+    }
+
+    .registration-card {
+        padding: 23px 18px;
+    }
+
+}
